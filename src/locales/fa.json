@@ -1,0 +1,71 @@
+{
+  "common": {
+    "welcome": "خوش آمدید",
+    "login": "ورود",
+    "logout": "خروج",
+    "name": "نام",
+    "search": "جستجو",
+    "loading": "در حال بارگذاری...",
+    "error": "خطا",
+    "retry": "تلاش مجدد",
+    "back": "بازگشت"
+  },
+  "login": {
+    "title": "داشبورد آب و هوا",
+    "subtitle": "نام خود را وارد کنید تا ادامه دهید",
+    "namePlaceholder": "نام خود را وارد کنید",
+    "nameRequired": "وارد کردن نام الزامی است",
+    "enterButton": "ورود به داشبورد"
+  },
+  "dashboard": {
+    "title": "داشبورد آب و هوا",
+    "welcome": "خوش آمدید، {{name}}!",
+    "searchPlaceholder": "جستجوی شهر...",
+    "currentWeather": "آب و هوای فعلی",
+    "temperature": "دما",
+    "feelsLike": "دمای احساسی",
+    "humidity": "رطوبت",
+    "windSpeed": "سرعت باد",
+    "pressure": "فشار هوا",
+    "visibility": "دید افقی",
+    "uvIndex": "شاخص UV",
+    "sunrise": "طلوع آفتاب",
+    "sunset": "غروب آفتاب",
+    "weatherCondition": "وضعیت",
+    "weatherDetails": "جزئیات آب و هوا",
+    "forecast": "پیش‌بینی ۵ روزه",
+    "todayForecast": "پیش‌بینی امروز",
+    "noData": "اطلاعات آب و هوا در دسترس نیست",
+    "searchError": "شهر پیدا نشد. لطفاً دوباره تلاش کنید.",
+    "networkError": "خطای شبکه. لطفاً اتصال اینترنت خود را بررسی کنید."
+  },
+  "settings": {
+    "language": "زبان",
+    "theme": "تم",
+    "lightMode": "حالت روشن",
+    "darkMode": "حالت تیره",
+    "english": "انگلیسی",
+    "persian": "فارسی"
+  },
+  "weather": {
+    "clear": "آفتابی",
+    "clouds": "ابری",
+    "rain": "بارانی",
+    "snow": "برفی",
+    "thunderstorm": "رعد و برق",
+    "drizzle": "نم‌نم باران",
+    "mist": "مه",
+    "fog": "مه غلیظ",
+    "haze": "گرد و غبار",
+    "dust": "غبار"
+  },
+  "units": {
+    "celsius": "°C",
+    "fahrenheit": "°F",
+    "kmh": "کیلومتر بر ساعت",
+    "mph": "مایل بر ساعت",
+    "hpa": "هکتوپاسکال",
+    "km": "کیلومتر",
+    "percentage": "٪"
+  }
+}
